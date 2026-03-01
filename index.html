@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile Care Dental Clinic</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+/* Navbar */
+header{
+  background:rgba(0,150,199,0.9);
+  position:fixed;
+  width:100%;
+  z-index:1000;
+}
+
+nav{
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding:15px 0;
+  color:white;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+}
+
+nav ul li{
+  margin-left:20px;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+}
+
+/* Hero Section */
+.hero{
+  height:100vh;
+  background:linear-gradient(-45deg,#0096c7,#48cae4,#90e0ef,#caf0f8);
+  background-size:400% 400%;
+  animation:gradientBG 10s ease infinite;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+@keyframes gradientBG{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.hero h1{
+  font-size:45px;
+  color:#023e8a;
+}
+
+.btn{
+  margin-top:20px;
+  padding:12px 30px;
+  background:#0077b6;
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+/* Sections */
+.section{
+  padding:100px 20px;
+  text-align:center;
+}
+
+.hidden{
+  opacity:0;
+  transform:translateY(50px);
+  transition:all 1s ease;
+}
+
+.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Cards */
+.service-box{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  width:260px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-15px) scale(1.05);
+}
+
+/* Contact Form */
+form{
+  display:flex;
+  flex-direction:column;
+  max-width:400px;
+  margin:auto;
+}
+
+form input, form textarea{
+  margin:10px 0;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+form button{
+  padding:12px;
+  background:#0096c7;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+form button:hover{
+  background:#0077b6;
+}
+
+/* WhatsApp Button */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px;
+  border-radius:50%;
+  font-size:24px;
+  text-decoration:none;
+  box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer{
+  background:#023e8a;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+/* Fade-in */
+.fade-in{
+  opacity:0;
+  animation:fadeIn 1s forwards;
+}
+
+.delay{animation-delay:0.5s;}
+.delay2{animation-delay:1s;}
+
+@keyframes fadeIn{
+  to{opacity:1;}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">🦷 Smile Care Dental</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1 class="fade-in">Your Perfect Smile Begins Here</h1>
+  <p class="fade-in delay">Advanced & Affordable Dental Care</p>
+  <a href="#contact" class="btn fade-in delay2">Book Appointment</a>
+</section>
+
+<section id="services" class="section hidden">
+  <h2>Our Services</h2>
+  <div class="service-box">
+    <div class="card">
+      <h3>Dental Checkup</h3>
+      <p>Complete oral health examination</p>
+    </div>
+    <div class="card">
+      <h3>Teeth Whitening</h3>
+      <p>Professional smile brightening</p>
+    </div>
+    <div class="card">
+      <h3>Braces & Aligners</h3>
+      <p>Perfect teeth alignment solutions</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section hidden">
+  <h2>About Our Clinic</h2>
+  <p>We use modern equipment & painless procedures to ensure your comfort.</p>
+</section>
+
+<section id="contact" class="section hidden">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<a href="https://wa.me/919000000000" class="whatsapp" target="_blank">💬</a>
+
+<footer>
+  <p>© 2026 Smile Care Dental Clinic</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+});
+
+document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
